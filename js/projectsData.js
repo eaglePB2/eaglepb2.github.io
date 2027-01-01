@@ -126,5 +126,21 @@ export const projectsData = [
         badge: null,
         img: "https://steam-gift-generator.vercel.app/preview.png",
         url: "https://steam-gift-generator.vercel.app/"
+    },
+    {
+        title: "BookShop Swing",
+        category: "blue",
+        desc: "用Java Swing重製的學校作業，書店管理系統",
+        badge: "新",
+        img: "https://raw.githubusercontent.com/eaglePB2/BookShop_Swing/main/docs/images/sales.png",
+        url: "https://github.com/eaglePB2/BookShop_Swing"
+    },
+    {
+        title: "StudyFuel",
+        category: "blue",
+        desc: "大專畢業專題重製版，校園美食預訂系統",
+        badge: "新",
+        img: "https://raw.githubusercontent.com/eaglePB2/StudyFuel/main/docs/images/adminfuel-dashboard.png",
+        url: "https://github.com/eaglePB2/StudyFuel"
     }
 ];
